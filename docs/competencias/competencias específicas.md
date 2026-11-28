@@ -18,7 +18,7 @@ Entender, analizar, especificar y validar las necesidades de la clienta para tra
 
 **Entrega 3:**
 - **Verificación:** cada integrante revisó su requisito, su historia de usuario y sus casos de uso contra los wireframes, y dejó en el issue lo que cambió (issues #70 a #75).
-- **Validación con usuarios:** la prueba de usabilidad con 12 estudiantes y con la coordinación del DOCE comprueba si las funciones especificadas resuelven las tareas reales; RNF01 pedía al menos 5 estudiantes.
+- **Validación con usuarios:** la prueba de usabilidad con 14 estudiantes y con la coordinación del DOCE comprueba si las funciones especificadas resuelven las tareas reales; RNF01 pedía al menos 5 estudiantes.
 - **Cobertura:** el prototipo se revisó contra los 124 criterios de aceptación; 105 se cumplen con el flujo normal y 19 con un estado forzado (`prototipo/COBERTURA.md`).
 
 ### Diseño y modelado de software

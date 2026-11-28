@@ -19,7 +19,7 @@ Tomado de [`prototipo/COBERTURA.md`](<../prototipo/COBERTURA.md>):
 | Requisitos | Cobertura en el prototipo | Lo que falta |
 |---|---|---|
 | Funcionales (RF01 a RF11) | 124 de 124 criterios de aceptación (100 %): 105 con el flujo normal y 19 con estado forzado | Los 19 dependen de un fallo del servidor o de otra persona, así que solo se pueden simular |
-| RNF01 Usabilidad | Detalle y directorio a 1 clic de Inicio; prueba de usabilidad en curso | Resultados de la prueba |
+| RNF01 Usabilidad | Detalle y directorio a 1 clic de Inicio; prueba con 14 estudiantes y la coordinación, resultados en el [reporte](<../Pruebas de usabilidad/Reporte de la prueba de usabilidad.md>) | Tiempo y clics, que la prueba remota no midió |
 | RNF02 Compatibilidad | 360 a 1920 px sin desplazamiento horizontal en Chrome y Edge | Firefox y Safari |
 | RNF03 Mantenibilidad | Todo el contenido se crea, edita y retira desde el panel | Directorio y tutorías no tienen RF ni wireframe propios |
 | RNF04 Seguridad | Panel protegido, mensaje genérico, bloqueo por intentos y expiración de sesión | Hash de contraseñas y HTTPS (no se pueden demostrar en un prototipo local) |
