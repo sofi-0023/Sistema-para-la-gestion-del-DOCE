@@ -2,19 +2,6 @@
 
 Resultados de la prueba informal de usabilidad del prototipo del Sistema para la gestión del DOCE (tercera entrega). El método está en la [Guía de la prueba de usabilidad](<Guía de la prueba de usabilidad.md>).
 
-## Contenido
-
-1. [Resumen](#1-resumen)
-2. [Método](#2-método)
-3. [Resultados por apartado](#3-resultados-por-apartado)
-4. [Puntaje SUS](#4-puntaje-sus)
-5. [Hallazgo principal: la coordinación del DOCE](#5-hallazgo-principal-la-coordinación-del-doce)
-6. [Problemas recurrentes](#6-problemas-recurrentes)
-7. [Comentarios de los participantes](#7-comentarios-de-los-participantes)
-8. [Cumplimiento de RNF01](#8-cumplimiento-de-rnf01)
-9. [Mejoras propuestas, en orden de prioridad](#9-mejoras-propuestas-en-orden-de-prioridad)
-10. [Limitaciones](#10-limitaciones)
-
 ## 1. Resumen
 
 - Participaron **15 personas**: 14 estudiantes y la coordinadora del DOCE (la única persona con ese rol).
