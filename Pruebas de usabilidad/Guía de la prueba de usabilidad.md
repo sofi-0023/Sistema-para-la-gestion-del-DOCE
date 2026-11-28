@@ -36,9 +36,9 @@ Preguntas que responde la prueba:
 
 ## 3. Participantes
 
-| Perfil | Quiénes | Respuestas al 27 de noviembre |
+| Perfil | Quiénes | Respuestas finales |
 |---|---|---|
-| Estudiante | Estudiantes de la FMAT que no habían visto el prototipo | 12 |
+| Estudiante | Estudiantes de la FMAT que no habían visto el prototipo | 14 |
 | Coordinación del DOCE | La persona a cargo de la coordinación del DOCE. Es la única persona del departamento con ese rol, así que este perfil tiene **un solo participante** | 1 |
 
 RNF01 pide al menos 5 estudiantes, y ya se superó. Para la coordinación, el resultado de una sola persona se reporta como un **caso individual**, no como porcentaje.
@@ -189,7 +189,7 @@ Reporta el promedio, el mínimo y el máximo de los estudiantes. Reporta el punt
 
 ## 9. Reporte
 
-El reporte va en `Pruebas de usabilidad/Reporte de la prueba de usabilidad.md`. Debe incluir:
+El reporte está en [Reporte de la prueba de usabilidad](<Reporte de la prueba de usabilidad.md>). Debe incluir:
 
 1. **Resumen:** cuántas personas participaron, qué tan bien les fue y los 3 problemas principales.
 2. **Método:** prueba remota sin moderador, PDF por WhatsApp, encuesta en Microsoft Forms, fechas y número de participantes por perfil.

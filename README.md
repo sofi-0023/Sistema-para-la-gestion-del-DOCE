@@ -76,6 +76,8 @@ Hoy las convocatorias del DOCE se envían por correo institucional. Entre tantos
 | [Bocetos](<Diseño/Bocetos>) | Una carpeta por requisito, con sus estados |
 | [Guías de diseño](<Diseño/Guías y herramientas de diseño.md>) | Paleta 1c, tipografía, accesibilidad y herramientas |
 | [Wireframes y prototipo](<Diseño/Wireframes>) | Estilo definido y prototipo navegable |
+| [Prueba de usabilidad](<Pruebas de usabilidad/Guía de la prueba de usabilidad.md>) | Cómo se hizo la prueba del prototipo |
+| [Reporte de la prueba de usabilidad](<Pruebas de usabilidad/Reporte de la prueba de usabilidad.md>) | Resultados por apartado, SUS por perfil, problemas y mejoras priorizadas |
 | [Prototipo HTML](prototipo/README.md) | Prototipo navegable (`prototipo/index.html`) y modo de prueba de usabilidad |
 | [Logotipo](<Diseño/Logotipo>) | Logotipo vectorizado y versiones a una tinta |
 | [Proceso](<docs/proceso>) | Descripción y gestión del proceso, y bitácoras de reunión |
