@@ -95,6 +95,28 @@ El prototipo HTML de la entrega 3 se revisó contra los **124 criterios de acept
 
 ---
 
+## Cambios respecto a la entrega 2
+
+En el Sprint 3 cada integrante verificó el requisito que refinó en la entrega 2, su historia de usuario y sus casos de uso contra los wireframes y contra los requisitos que dependen de él (issues #70 a #75). Lo encontrado se corrigió en los PR #77 a #80 y #83 y en commits directos para RF01, RF04 y RF05. La verificación de RF01, con sus 20 hallazgos, está en [Verificación RF - 01](<RF - 01/Verificación RF - 01.md>).
+
+| Requisito | Entrega 2 | Entrega 3 |
+|---|---|---|
+| RF01 | Calendario de "eventos y avisos" con sede; CU-01 mezclaba pasos del estudiante y del administrador | Calendario solo de **actividades** (los avisos quedan en su espacio, como dice RF03); "sede" pasa a "lugar" o "Virtual"; nuevos criterios de actividad cancelada y no disponible; CU-01 queda solo con el estudiante |
+| RF02 | Detalle según modalidad | Flujos alternativos de actividad no disponible y error de consulta con "Reintentar" y "Volver al calendario"; criterios de aceptación ampliados |
+| RF03 | Cuatro subrequisitos de crear y publicar | Historia de usuario reescrita por escenarios: guardar como borrador, campos obligatorios según la modalidad (lugar, enlace o ambos), revisar y publicar; los borradores no son visibles para el estudiantado; CU-03.1 a CU-03.4 ajustados |
+| RF04 | RF04.1 Editar y RF04.2 Cancelar | Criterios numerados CA1 a CA8 en RF04.1 (datos actuales, campos por tipo, cambio de fecha, validación, no editar lo cancelado, solo administrador) y confirmación antes de cancelar en RF04.2 |
+| RF05 | Datos de cada persona del directorio | Siete criterios: acceso sin sesión, medios de contacto sin campos vacíos, ficha de detalle, directorio vacío, error de conexión y orden alfabético |
+| RF06 | Consulta y gestión en una frase | Se divide en **RF06.1 a RF06.5**: consultar, acceso rápido a líneas destacadas, registrar, modificar y eliminar; se definen los datos de cada línea y las validaciones |
+| RF07 | Catálogo y detalle | Se divide en **RF07.1 a RF07.3**: catálogo paginado, filtro por tipo y detalle con lo que se muestra según el tipo |
+| RF08 | Agregar, actualizar y retirar | CU-08 reescrito; eliminar un material lo quita del sistema |
+| RF09 | Un solo caso de uso | Se separa en **CU-09.1** (gestión por el administrador) y **CU-09.2** (consulta pública), con criterio de visualización de la galería |
+| RF10 | Historia de usuario con nombre de RF13 | Historia y caso de uso renombrados a RF10, con criterios de aceptación y flujos de sin registros, error de conexión y guía no disponible |
+| RF11 | Historia de usuario con nombre de RF14 | Historia renombrada a RF11; CU-14 con siete flujos alternativos (credenciales inválidas, campos vacíos, bloqueo tras 5 intentos, cancelar, sesión expirada, acceso sin sesión y error de conexión) |
+
+Los requisitos no funcionales no cambiaron en esta entrega: se usaron como criterio para construir y revisar el prototipo ([cobertura](<../../prototipo/COBERTURA.md>)).
+
+---
+
 ## Cambios respecto a la entrega 1
 
 | Requisito | Entrega 1 | Entrega 2 |
