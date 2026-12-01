@@ -7,10 +7,10 @@ Este documento explica **con qué herramientas** se organiza y se sigue el traba
 | Herramienta | Para qué la usamos | Evidencia |
 |---|---|---|
 | **GitHub Issues** | Una tarea por issue, con responsable asignado. Cada tipo de tarea tiene su plantilla | Issues · plantillas |
-| **GitHub Milestones** | Agrupar los issues de un sprint y ver su avance | Sprint 2 - Diseño |
-| **Ramas y Pull Requests** | Cada quien trabaja en su rama `feature/` y entrega por PR a `entrega-2`; otro integrante revisa | Pull requests · plantilla de PR |
+| **GitHub Milestones** | Agrupar los issues de un sprint y ver su avance | Sprint 2 - Diseño · Sprint 3 - Pruebas |
+| **Ramas y Pull Requests** | Cada quien trabaja en su rama `feature/` y entrega por PR a la rama de la entrega (`entrega-2`, `entrega-3`); otro integrante revisa | Pull requests · plantilla de PR |
 | **Bot de revisión** | Bloquea un PR si quedaron marcadores de conflicto sin resolver | revision.yml |
-| **To-do de la entrega** | Lista de cada punto de la rúbrica para marcar lo terminado | to-do-entrega-2 |
+| **To-do de la entrega** | Lista de cada punto de la rúbrica para marcar lo terminado | to-do-entrega-2 · to-do-entrega-3 |
 | **Métrica de contribución** | Registrar metas asignadas y completadas por integrante | Métrica |
 | **Discord** | Servidor del equipo: reuniones de voz en la "Sala de reuniones", avisos en `#anuncios`, agenda en `#planes-para-reuniones` y material en `#recursos` | Capturas |
 | **Bitácoras** | Acuerdos, asistencia y pendientes de cada reunión | Bitácoras |
@@ -28,8 +28,8 @@ Este documento explica **con qué herramientas** se organiza y se sigue el traba
 ## Cómo recorre una tarea
 
 1. **Se asigna:** en la planeación, la tarea se convierte en un issue con su plantilla, un responsable y, si es del sprint, su milestone.
-2. **Se trabaja:** la persona responsable crea su rama `feature/[nombre-meta]` desde `entrega-2` y hace commits con prefijo `Docs:`, `Fix:` o `Feat:`.
-3. **Se entrega:** abre un PR hacia `entrega-2` con la plantilla llena y el issue vinculado (`Closes #número`).
+2. **Se trabaja:** la persona responsable crea su rama `feature/[nombre-meta]` desde la rama de la entrega (`entrega-2` o `entrega-3`) y hace commits con prefijo `Docs:`, `Fix:` o `Feat:`.
+3. **Se entrega:** abre un PR hacia la rama de la entrega con la plantilla llena y el issue vinculado (`Closes #número`).
 4. **Se revisa:** otro integrante revisa el PR (nadie aprueba el suyo) y el bot comprueba que no haya conflictos sin resolver.
 5. **Se integra:** el PR aprobado se une con *squash* y el issue se cierra.
 6. **Se registra:** se marca en el to-do de la entrega, se anota en la bitácora y cuenta en la métrica de contribución.
@@ -50,6 +50,12 @@ Al 30 de octubre de 2026:
 - **20 issues de trabajo**, todos cerrados: 11 de refinamiento de requisitos, 6 de bocetos y 3 de casos de uso y otros ajustes.
 - **13 pull requests integrados** a `entrega-2`: Jennyfer 5, Rafael 3, Daniel 2, Jahzeel 2 y Gabriel 1.
 - **4 reuniones documentadas** en bitácora, incluida una con la clienta.
+
+## Números de la tercera entrega
+
+Al 27 de noviembre de 2026:
+- **7 issues de trabajo** en el milestone Sprint 3 - Pruebas (#70 a #76): 6 de verificación de requisitos y 1 del prototipo HTML.
+- **8 pull requests integrados** a `entrega-3` (#77 a #80 y #82 a #85). RF01, RF04 y RF05 se ajustaron con commits directos.
 
 ## Evidencia de las reuniones
 

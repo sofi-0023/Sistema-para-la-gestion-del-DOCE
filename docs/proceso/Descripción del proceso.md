@@ -1,6 +1,6 @@
 # Descripción del proceso
 
-Para la segunda entrega el equipo trabajó con **Scrum**, en **dos sprints de una semana** antes de la entrega del 31 de octubre de 2026. Todo lo que aparece aquí sale de las bitácoras de reunión, de los issues y del milestone del Sprint 2.
+El equipo trabaja con **Scrum**. Para la segunda entrega hubo **dos sprints de una semana** antes de la entrega del 31 de octubre de 2026 (Sprints 1 y 2), y para la tercera entrega **un sprint de una semana** antes del 30 de noviembre de 2026 (Sprint 3). Todo lo que aparece aquí sale de las bitácoras de reunión, de los issues, de los pull requests y de los milestones de cada sprint.
 
 ## Roles
 
@@ -138,3 +138,40 @@ La asistencia a la reunión con Laura (27/10) no quedó registrada en la bitáco
 | 26/10/2026 | Reunión de equipo, inicio del Sprint 2 |
 | 27/10/2026 | Reunión con Laura (clienta) |
 | 28/10/2026 | Reunión de Scrum: presentación de bocetos |
+
+---
+
+## Sprint 3 — Pruebas (23 al 30 de noviembre)
+
+**Objetivo:** verificar que cada requisito funcional, su historia de usuario y sus casos de uso estén completos y correctos, aplicar los cambios necesarios y construir el prototipo HTML a partir de los requisitos verificados para hacer la prueba de usabilidad.
+
+El backlog completo, con el detalle de cada issue, está en [Backlog Sprint 3](<Backlog Sprint 3.md>). Milestone: **Sprint 3 - Pruebas**.
+
+**Reparto** (cada integrante verificó los requisitos que refinó en la entrega 2):
+
+| Responsable | Tarea | Issue | PR integrado |
+|---|---|---|---|
+| Sofía | Verificar y ajustar RF01 | #70 | Commit directo, 22/11 |
+| Jennyfer | Verificar y ajustar RF02 y RF03 | #71 | #77, 22/11 |
+| Daniel | Verificar y ajustar RF04 y RF05 | #72 | Commits directos, 23/11 |
+| Gabriel | Verificar y ajustar RF06 y RF07 | #73 | #80 y #83, 23/11 |
+| Jahzeel | Verificar y ajustar RF08 y RF09 | #74 | #79, 23/11 |
+| Rafael | Verificar y ajustar RF10 y RF11 | #75 | #78, 22/11 |
+| Sofía | Prototipo HTML | #76 | #82 y #85, 27/11 |
+| Sofía | Guía de la prueba de usabilidad | — | #84, 27/11 |
+
+**Resultados:**
+- Los 11 requisitos funcionales quedaron verificados contra sus historias de usuario, criterios de aceptación y casos de uso.
+- Prototipo HTML navegable en [`prototipo/`](<../../prototipo/README.md>), con vistas de estudiante y de administración. Su [cobertura](<../../prototipo/COBERTURA.md>) revisa los 124 criterios de aceptación de RF01 a RF11.
+- [Guía de la prueba de usabilidad](<../../Pruebas de usabilidad/Guía de la prueba de usabilidad.md>) y materiales para estudiantes y para la Coordinación del DOCE. La encuesta en Microsoft Forms quedó abierta hasta el domingo 29 de noviembre.
+
+## Cambios del proceso respecto a la entrega 2
+
+| Entrega 2 | Entrega 3 | Por qué |
+|---|---|---|
+| Dos sprints: uno de requisitos y otro de diseño | Un sprint de una semana con un objetivo único: verificar y probar | El alcance de la entrega era más corto y los requisitos ya estaban refinados |
+| Un issue por requisito y otro por boceto | Un issue por par de requisitos, con el mismo responsable de la entrega 2 | Quien refinó un requisito es quien mejor sabe qué revisar |
+| Las tareas se describían en el issue | Todas las tareas usan la plantilla "Tarea", con entregable y condición de "terminado" escritos | Para que la Product Owner pudiera aceptar cada tarea sin ambigüedad |
+| Validación de interfaces solo con Figma | Prototipo HTML y prueba de usabilidad remota con estudiantes y con la Coordinación | Laura pidió en la reunión del 27/10 probar un prototipo con usuarios |
+| Los PR iban a `entrega-2` | Los PR van a `entrega-3` | Una rama por entrega |
+
