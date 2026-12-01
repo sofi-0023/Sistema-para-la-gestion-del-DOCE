@@ -13,7 +13,6 @@ Cómo hicimos la prueba informal de usabilidad del prototipo del Sistema para la
 7. [Encuesta](#7-encuesta)
 8. [Cómo analizar los resultados](#8-cómo-analizar-los-resultados)
 9. [Reporte](#9-reporte)
-10. [Pendientes](#10-pendientes)
 
 ## 1. Resumen
 
@@ -204,12 +203,3 @@ El reporte está en [Reporte de la prueba de usabilidad](<Reporte de la prueba d
    - El prototipo usa datos de ejemplo.
 
 El Excel con las respuestas **no se sube al repositorio**, porque Microsoft Forms puede guardar nombre y correo. En el reporte solo van totales y frases sin nombres.
-
-## 10. Pendientes
-
-| Cuándo | Qué |
-|---|---|
-| Domingo 29 nov | Cerrar la encuesta y descargar el Excel |
-| Domingo 29 nov | Llenar las tablas de los pasos 1 a 3 y calcular el SUS |
-| Domingo 29 nov | Escribir el reporte |
-| Lunes 30 nov | Entrega |

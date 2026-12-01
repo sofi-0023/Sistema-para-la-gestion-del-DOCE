@@ -40,4 +40,3 @@ Las que empiezan con `#` se abren con `index.html` delante. Las de `#/admin` pid
 
 - Firefox, Safari, un celular físico, Lighthouse y lector de pantalla.
 - Hash de contraseñas y HTTPS (RNF04): no se demuestran en archivos locales.
-- Registro de prompts en `docs/Claude/prompts.md`: pendiente del equipo.

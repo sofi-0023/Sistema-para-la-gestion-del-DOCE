@@ -6,7 +6,7 @@ Revisado sobre la rama `entrega-3`: `Requisitos funcionales.md`, `RF - 01/Histor
 
 ### Requisito
 
-1. **Avisos en el calendario.** RF01 dice que el calendario muestra "eventos y avisos" con nombre, sede, fecha y hora. Pero RF03.3 define el aviso solo con título y contenido (sin sede, fecha ni hora) y RF03 dice que los avisos se publican "en el espacio destinado a su consulta", no en el calendario. Los dos documentos se contradicen. **Decisión pendiente.**
+1. **Avisos en el calendario.** RF01 dice que el calendario muestra "eventos y avisos" con nombre, sede, fecha y hora. Pero RF03.3 define el aviso solo con título y contenido (sin sede, fecha ni hora) y RF03 dice que los avisos se publican "en el espacio destinado a su consulta", no en el calendario. Los dos documentos se contradicen. **Se decidió que el calendario muestre solo actividades** (ver la propuesta de cambios).
 2. **"Sede" no aplica a actividades virtuales.** RF02 usa "lugar" o "enlace" según la modalidad. Una actividad virtual no tiene sede.
 3. **Vocabulario.** RF01 dice "eventos"; RF02, RF03 y RF04 dicen "actividades".
 4. **Canceladas.** RF04.2 dice que las actividades canceladas siguen en el calendario con la etiqueta "Cancelada" hasta su fecha, y P02 ya lo muestra, pero RF01 no lo menciona.

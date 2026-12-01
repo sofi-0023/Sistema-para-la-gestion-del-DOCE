@@ -81,7 +81,7 @@ Las 13 mejoras priorizadas que salen de la prueba están en la sección 9 del re
 |---|---|
 | **Entrega 1** — Propuesta, problemática y objetivos | Entregada |
 | **Entrega 2** — Requisitos, casos de uso, historias de usuario, bocetos, wireframes y prototipo | Entregada |
-| **Entrega 3** — Verificación de requisitos, prototipo HTML y prueba de usabilidad | En curso |
+| **Entrega 3** — Verificación de requisitos, prototipo HTML y prueba de usabilidad | Entregada |
 
 ## Documentación
 
@@ -109,10 +109,11 @@ Organizada según las secciones de la lista de cotejo.
 | | [Métrica de contribución](<docs/roles y metas/metrica-contribucion-individual.md>) | Metas por integrante, evidencia y acumulado |
 | | [To-do de la entrega 3](<docs/roles y metas/to-do-entrega-3.md>) | Cada punto de la lista de cotejo |
 | Competencias | [Competencias](<docs/competencias>) | Competencias genéricas y específicas por entrega |
+| | [Crítica constructiva al curso](<docs/competencias/Crítica constructiva al curso.md>) | Actividades a mejorar y propuestas alternativas |
 | Otros | [Referencias](<docs/bibliografía>) | Referencias bibliográficas |
 | | [Historial de prompts](<docs/Claude>) | Instrucciones usadas con Claude y skills de diseño |
 
-**Videos de presentación:** [entrega 2](https://youtu.be/VTZ2iUp1qRs?si=Mxc6zNCrfXF_YfDs) · entrega 3 (pendiente).
+**Videos de presentación:** [entrega 2](https://youtu.be/VTZ2iUp1qRs?si=Mxc6zNCrfXF_YfDs) · [entrega 3](https://youtu.be/a4lyQ8qRpnk).
 
 ## Equipo
 

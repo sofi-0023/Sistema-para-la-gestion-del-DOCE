@@ -44,15 +44,15 @@
 - [x] 5.8- Organización y documentación del repositorio (MD en las secciones principal y secundarias, con evidencias/artefactos)
 
 ### 6-Presentación del avance
-- [ ] 6.1- Formato de la presentación (diapositivas balanceadas, audio uniforme, diagramas, gráficas, consistencia visual)
-- [ ] 6.2- Ajustarse al tiempo de presentación (10 minutos)
-- [ ] 6.3- Ritmo de la presentación (flujo claro del desarrollo del proyecto)
-- [ ] 6.4- Uso del lenguaje de IS (correcto, práctico y sintético; ritmo, tono y pitch)
+- [x] 6.1- Formato de la presentación (diapositivas balanceadas, audio uniforme, diagramas, gráficas, consistencia visual)
+- [x] 6.2- Ajustarse al tiempo de presentación (10 minutos)
+- [x] 6.3- Ritmo de la presentación (flujo claro del desarrollo del proyecto)
+- [x] 6.4- Uso del lenguaje de IS (correcto, práctico y sintético; ritmo, tono y pitch)
 
 ### 7-Competencias
 - [x] 7.1- Competencias genéricas (argumentar con actividades específicas del desarrollo del producto)
 - [x] 7.2- Competencias específicas (argumentar con actividades específicas del desarrollo del producto)
-- [ ] 7.3- Crítica constructiva al curso (actividades a mejorar, cambiar o eliminar, y propuestas alternativas específicas)
+- [x] 7.3- Crítica constructiva al curso (actividades a mejorar, cambiar o eliminar, y propuestas alternativas específicas)
 
 ### 8-Extra (recomendado)
 - [ ] 8.1- Lista de cotejo que mapea cada indicador con su evidencia en el repositorio
